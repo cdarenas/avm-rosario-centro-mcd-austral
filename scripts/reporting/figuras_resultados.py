@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Figuras de resultados para la tesis, generadas EXCLUSIVAMENTE desde los CSV del
+"""Figuras de resultados del proyecto, generadas EXCLUSIVAMENTE desde los CSV del
 pipeline (reports/tables/modelado/*.csv). No contiene números escritos a mano:
 todo se lee de los artefactos que producen los notebooks ejecutados, de modo que
-una corrida desde cero reproduce exactamente lo que aparece en la tesis.
+una corrida desde cero reproduce exactamente los resultados reportados.
 
 Salida: reports/figures/resultados/*.png
 """

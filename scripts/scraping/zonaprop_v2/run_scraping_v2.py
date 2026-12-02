@@ -3,7 +3,7 @@
 run_scraping_v2.py — Orquestador del scraper v2 (Fase 2).
 
 Reutiliza el motor existente (cloudscraper + parsing __NEXT_DATA__, dos etapas) y le agrega
-lo que exige la tesis:
+lo que exige el proyecto:
   - capture_date por corrida (snapshot); historial de precios y republicaciones.
   - property_id (estricto) + building_cluster_id (group-aware split).
   - coordenadas persistidas + marca de geocodificación pendiente.

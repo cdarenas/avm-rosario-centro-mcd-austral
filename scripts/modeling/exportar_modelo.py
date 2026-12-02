@@ -59,7 +59,7 @@ joblib.dump({"pipeline": pipe, "cols": cols, "target": "log1p(precio_usd)",
 meta = {"model": "LightGBM", "scenario": "S4", "target": "log1p(precio_usd)",
         "inverse_transform": "expm1", "feature_count": len(cols),
         "conformal_q_log": round(q, 4), "conformal_nivel": 0.90, "mape_pct": round(mape, 1),
-        "intervalo_conformal_90": "pred_log ± q  ->  [expm1(pred_log - q), expm1(pred_log + q)]  (tesis: garantía 90%)",
+        "intervalo_conformal_90": "pred_log ± q  ->  [expm1(pred_log - q), expm1(pred_log + q)]  (garantía 90%)",
         "rango_orientativo": {
             "percentil_ape": ROBOT_P, "ape_pct": round(e_robot*100, 1), "forma": "simetrica",
             "formula": "lower = pred_usd * (1 - e),  upper = pred_usd * (1 + e)   con e = ape_pct/100",
@@ -119,7 +119,7 @@ print(f"Artefacto: avm_lightgbm_final.joblib (md5 {h}) | q(log)={q:.4f} | MAPE={
 print(f"APE percentiles OOF: " + ", ".join(f"P{p}={v:.1f}%" for p,v in ape_pctls.items()))
 print(f"Caso de referencia -> predicción USD {pred_usd:,.2f}")
 print(f"  Rango orientativo robot (P{ROBOT_P} simetrico, +/-{e_robot*100:.1f}%): [USD {pred_usd*(1-e_robot):,.0f} ; USD {pred_usd*(1+e_robot):,.0f}]")
-print(f"  Conformal 90% (tesis):            [USD {lo:,.0f} ; USD {hi:,.0f}]")
+print(f"  Conformal 90%:            [USD {lo:,.0f} ; USD {hi:,.0f}]")
 print("Chequeo por segmento (mape / ape_p80 / sesgo_medio USD):")
 for s,d in seg_check.items():
     print(f"  {s:9s} n={d['n']:4d}  MAPE={d['mape_pct']:4.1f}%  P80={d['ape_p80_pct']:4.1f}%  sesgo={d['sesgo_medio_usd']:+,.0f}")

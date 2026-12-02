@@ -50,7 +50,7 @@ def money_fmt(x, _p=None):
 def k_fmt(x, _p=None):
     return f'{x/1e6:.1f}M' if abs(x) >= 1e6 else f'{x/1e3:.0f}k'
 
-# Etiquetas legibles para figuras (nombres crudos de columnas -> texto de tesis)
+# Etiquetas legibles para figuras (nombres crudos de columnas -> texto legible)
 LABELS = {
     'eda_precio_usd': 'Precio (USD)', 'eda_precio_m2': 'Precio USD/m²',
     'eda_superficie_total_m2': 'Superficie total', 'eda_superficie_cubierta_m2': 'Superficie cubierta',
@@ -126,7 +126,7 @@ num = lambda c: pd.to_numeric(df[c], errors='coerce')
 # Encabezado
 # =============================================================================
 H(f"""<h1>EDA — Muestra de modelado · Distrito Centro (ventana temporal)</h1>
-<p class="sub">Tesis AVM Rosario · dataset <code>zonaprop_v2_eda_centro_v6</code> (ventana ≤6 meses) ·
+<p class="sub">AVM Rosario · dataset <code>zonaprop_v2_eda_centro_v6</code> (ventana ≤6 meses) ·
 generado {datetime.date.today().isoformat()}</p>
 <div class="callout"><b>Alcance.</b> Análisis exploratorio de la muestra de modelado
 ({N:,} avisos, precio de <b>publicación</b> en USD). No se imputan faltantes ni se
@@ -501,7 +501,7 @@ ul li{margin:.3rem 0}
 MATHJAX = ("<script>MathJax={tex:{inlineMath:[['\\\\(','\\\\)']],displayMath:[['$$','$$']]}};</script>"
            "<script src='https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js' async></script>")
 html = (f"<!doctype html><html lang='es'><head><meta charset='utf-8'>"
-        f"<title>EDA final Centro v4 — Tesis AVM Rosario</title>{MATHJAX}<style>{CSS}</style></head>"
+        f"<title>EDA final Centro v4 — AVM Rosario</title>{MATHJAX}<style>{CSS}</style></head>"
         f"<body>{''.join(PARTS)}</body></html>")
 with open(OUT_HTML, 'w', encoding='utf-8') as f:
     f.write(html)

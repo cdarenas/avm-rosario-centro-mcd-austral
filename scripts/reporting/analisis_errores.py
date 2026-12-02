@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Análisis de errores por segmento de precio (OOF del MODELO FINAL) y métricas por
-partición para las tres familias, bajo el protocolo group-aware del Capítulo 4.
+partición para las tres familias, bajo el protocolo group-aware del proyecto.
 El LightGBM es el modelo final (notebook 04, importado de modelo_final.py).
 Salidas: metricas_por_fold_s4.csv · error_por_segmento.csv · r6_error_por_segmento.png
 """

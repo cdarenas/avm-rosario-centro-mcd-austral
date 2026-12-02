@@ -33,7 +33,7 @@ exclusión acompañan siempre a los artefactos, aunque los datos no se versionen
 
 Se versiona de manera explícita
 `processed/zonaprop_v2_eda_centro_v1.csv.gz`, sin reducir columnas ni modificar
-su contenido, para compartir el avance con el director de tesis. Su manifiesto
+su contenido, para compartir el avance con el director. Su manifiesto
 acompañante registra hash, dimensiones, procedencia y estado de calidad.
 
 Debe interpretarse como una versión preliminar y parcialmente depurada: conserva

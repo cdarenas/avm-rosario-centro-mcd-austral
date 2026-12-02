@@ -9,7 +9,7 @@ from pathlib import Path
 OUT = Path(__file__).resolve().parents[2] / "reports" / "figures" / "arquitectura"
 OUT.mkdir(parents=True, exist_ok=True)
 
-# paleta coherente con los reportes de la tesis
+# paleta coherente con los reportes del proyecto
 AZUL, NARANJA, VERDE, VIOL, GRIS = "#2c6e91", "#c0562b", "#3f8f5c", "#7C3AED", "#5b6b7a"
 
 g = Digraph("arquitectura", format="png")

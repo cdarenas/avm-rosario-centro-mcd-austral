@@ -4,7 +4,7 @@
 Entrena el MODELO FINAL de PI1 (LightGBM one-hot, notebook 04, importado de
 modelo_final.py) sobre toda la matriz de modelado y expone `tasar(i)`, que para una
 propiedad devuelve el precio estimado en dólares junto con la descomposición SHAP de
-su valuación. Guarda, además, un waterfall de ejemplo. Mismo modelo que el Capítulo 4.
+su valuación. Guarda, además, un waterfall de ejemplo. Mismo modelo final del estudio.
 """
 import sys, numpy as np, pandas as pd, shap, matplotlib
 matplotlib.use("Agg"); import matplotlib.pyplot as plt

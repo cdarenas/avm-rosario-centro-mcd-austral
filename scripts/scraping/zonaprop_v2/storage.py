@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-storage.py — Capa de almacenamiento del scraper v2 (esquema objetivo de la tesis).
+storage.py — Capa de almacenamiento del scraper v2 (esquema objetivo del proyecto).
 
 Diseño (Fase 1):
   - capturas: un registro por aviso POR corrida (snapshot). Permite historial de precios

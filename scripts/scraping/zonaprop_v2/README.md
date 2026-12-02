@@ -1,9 +1,9 @@
-# scraper_v2 — Scraper ZonaProp para la tesis (AVM Rosario)
+# scraper_v2 — Scraper ZonaProp (AVM Rosario)
 
 Extracción reproducible de avisos de departamentos del Distrito Centro de
 Rosario. Reutiliza el motor de scraping existente (`cloudscraper` + parsing
 `__NEXT_DATA__`, dos etapas) y agrega snapshots, trazabilidad, identidad y
-controles de calidad para la tesis.
+controles de calidad del proyecto.
 
 ## Módulos
 

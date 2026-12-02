@@ -2,7 +2,7 @@
 
 Modelo de valuación automática (**AVM**) interpretable para el **precio de publicación de departamentos** del Distrito Centro de Rosario, basado en *gradient boosting* (LightGBM) y explicabilidad (SHAP).
 
-Este repositorio contiene el código, los datos y los notebooks necesarios para **reproducir los resultados** de la tesis de maestría:
+Este repositorio contiene el código, los datos y los notebooks necesarios para **reproducir los resultados** del siguiente trabajo:
 
 > *Predicción interpretable del precio de publicación de departamentos: un modelo de valuación automática (AVM) basado en gradient boosting y explicabilidad para el Distrito Centro de Rosario.*
 > Autor: Cristian Daniel Arenas · Director: Enrique Gabriel Baquela
@@ -45,7 +45,7 @@ python run_pipeline.py --run       # re-ejecuta el pipeline (datos -> matriz -> 
 │   ├── interim/           # salidas intermedias del scraper
 │   └── processed/         # cadena de datasets v0->v6 + matriz de modelado (con manifiestos de hash)
 ├── reports/
-│   ├── tables/            # tablas de resultados (coinciden con las de la tesis)
+│   ├── tables/            # tablas de resultados (resultados finales)
 │   └── figures/           # figuras de resultados
 └── docs/                  # documentación técnica (PIPELINE, diccionario de variables, protocolo)
 ```

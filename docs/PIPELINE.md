@@ -1,6 +1,6 @@
 # Pipeline reproducible — AVM Distrito Centro (Rosario)
 
-Este documento describe la **cadena de procesamiento de datos** de la tesis, de forma que
+Este documento describe la **cadena de procesamiento de datos** del proyecto, de forma que
 cualquiera pueda **reproducir los mismos resultados a partir de la versión 1 del dataset**.
 
 ## Principios de reproducibilidad
